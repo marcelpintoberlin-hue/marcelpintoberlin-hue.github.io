@@ -1,0 +1,5 @@
+# MP Tech DE developer site: every page may be crawled.
+User-agent: *
+Allow: /
+
+Sitemap: https://marcelpintoberlin-hue.github.io/jade-moon-mahjong/sitemap.xml
